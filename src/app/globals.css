@@ -1,0 +1,85 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-sans);
+  --font-serif: var(--font-serif);
+  --font-handwriting: var(--font-handwriting);
+  --font-letter: var(--font-letter);
+}
+
+:root {
+  --bg-light-blue: #eaf2fb;
+  --bg-light-beige: #f6efe4;
+  --bg-parchment: #fcf7ee;
+  --ink-dark: #16202a;
+  --winter-blue: #163a5f;
+  --winter-blue-dark: #0f2944;
+  --amber-dark: #6b3f16;
+  --gold-warm: #c78d28;
+}
+
+body {
+  background-color: var(--bg-light-blue);
+  background-image:
+    radial-gradient(circle at 12% 10%, rgba(169, 202, 238, 0.45), transparent 42%),
+    radial-gradient(circle at 88% 15%, rgba(242, 229, 206, 0.65), transparent 44%),
+    linear-gradient(160deg, var(--bg-light-blue) 0%, var(--bg-light-beige) 100%);
+  color: var(--ink-dark);
+}
+
+.airmail-border {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    #163a5f 0px,
+    #163a5f 12px,
+    #fffdf9 12px,
+    #fffdf9 20px,
+    #8c581a 20px,
+    #8c581a 32px,
+    #fffdf9 32px,
+    #fffdf9 40px
+  );
+}
+
+.postcard-stamp-shell {
+  padding: 10px;
+  background-color: #e9f1fa;
+  border: 6px dotted #bfd2e6;
+  box-shadow: 0 14px 32px -14px rgba(15, 41, 68, 0.2);
+}
+
+.postage-stamp-perforated {
+  outline: 4px dotted #fcf7ee;
+  outline-offset: -2px;
+}
+
+@keyframes snowfall {
+  0% {
+    transform: translate3d(0, -8vh, 0);
+  }
+  50% {
+    transform: translate3d(14px, 50vh, 0);
+  }
+  100% {
+    transform: translate3d(-10px, 108vh, 0);
+  }
+}
+
+.snowflake {
+  position: absolute;
+  top: -10vh;
+  border-radius: 9999px;
+  background-color: #ffffff;
+  box-shadow: 0 0 6px rgba(199, 141, 40, 0.28);
+  will-change: transform;
+  animation-name: snowfall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .snowflake {
+    animation: none;
+    display: none;
+  }
+}
