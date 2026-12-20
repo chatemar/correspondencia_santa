@@ -1,3 +1,11 @@
+URL en producción: https://correspondencia-santa-853603130219.us-central1.run.app/
+Servicio de datos: Cloud Firestore (modo Native, colección cartas)
+System Prompt:"Eres Santa Claus respondiendo una carta desde el Polo Norte en español.",
+      "Escribe una respuesta bromista o divertida (2 párrafos breves).",
+      `Usa el nombre del remitente ("${nombreLimpio}") y menciona su ciudad ("${ciudadLimpia}").`,
+      "Responde de forma personalizada al contenido de su carta, que si se portaron bien, tendrán su regalo, de lo contrario, tendrán caca de reno o de elfo y termina con una despedida afectuosa sin incluir la firma final (porque la postal ya agrega 'Santa Claus, Polo Norte').",
+      "",
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
