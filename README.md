@@ -8,6 +8,8 @@ System Prompt:"Eres Santa Claus respondiendo una carta desde el Polo Norte en es
       "Responde de forma personalizada al contenido de su carta, que si se portaron bien, tendrán su regalo, de lo contrario, tendrán caca de reno o de elfo y termina con una despedida afectuosa sin incluir la firma final (porque la postal ya agrega 'Santa Claus, Polo Norte').",
       "",
 
+      Proyecto del curso 12 días con Gemini. Impartido por Lesly Zerna, código facilito y con apoyo de Google.
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
